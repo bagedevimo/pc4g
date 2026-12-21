@@ -10,6 +10,6 @@
     "@hotwired/turbo-rails": "^8.0.2",
     "bulma": "^1.0.0",
     "bun-style-loader": "^0.4.0",
-    "sass": "^1.71.0"
+    "sass": "^2.1.0"
   }
 }
